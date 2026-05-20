@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بطاقة تهنئة عيد الأضحى</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="eid-card.css">
+</head>
+<body>
+  <main class="eid-page">
+    <section class="eid-shell">
+      <div class="eid-copy">
+        <div class="topbar">
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button id="langArButton" type="button" class="lang-button is-active">AR</button>
+            <button id="langEnButton" type="button" class="lang-button">EN</button>
+          </div>
+        </div>
+
+        <h1 data-i18n="title">بطاقة تهنئة عيد الأضحى</h1>
+        <p data-i18n="description">
+          اكتب اسم الموظف، ثم اضغط على عرض الاسم لمعاينة البطاقة، وبعدها يمكنك تنزيل الصورة
+          بالاسم في منتصفها.
+        </p>
+
+        <div class="controls">
+          <label class="field" for="employeeName" data-i18n="nameLabel">اسم الموظف</label>
+          <input id="employeeName" type="text" placeholder="اكتب الاسم هنا" maxlength="60" autocomplete="off">
+
+          <div class="actions">
+            <button id="previewButton" type="button" class="button button-primary" data-i18n="previewButton">عرض الاسم</button>
+            <button id="downloadButton" type="button" class="button button-secondary" data-i18n="downloadButton">تنزيل الصورة</button>
+          </div>
+
+          <p id="statusMessage" class="status-message" role="status" aria-live="polite">
+            تأكد من وجود الصورة <strong>imageH.jpeg</strong> وملف الخط <strong>Adobe Arabic Bold</strong> داخل المشروع للحصول على النتيجة النهائية المطلوبة.
+          </p>
+        </div>
+      </div>
+
+      <div class="preview-panel">
+        <div class="card-preview" id="cardPreview">
+          <img id="cardImage" src="imageH.jpeg" alt="بطاقة تهنئة عيد الأضحى">
+          <div class="name-overlay" id="nameOverlay">اسم الموظف</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <canvas id="downloadCanvas" hidden></canvas>
+
+  <script src="eid-card.js"></script>
+</body>
+</html>
